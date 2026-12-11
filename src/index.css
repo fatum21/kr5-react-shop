@@ -1,0 +1,60 @@
+#root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+#main {
+  flex: 1 0 auto;
+}
+
+/* Состояния загрузки каталога */
+.skeleton-card {
+  min-height: 420px;
+  padding: var(--space-md);
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+}
+
+.skeleton {
+  background: linear-gradient(90deg, #edf1f3 25%, #f7f9fa 50%, #edf1f3 75%);
+  background-size: 200% 100%;
+  border-radius: var(--radius-sm);
+  animation: skeleton-wave 1.2s ease-in-out infinite;
+}
+
+.skeleton--image {
+  height: 180px;
+  margin-bottom: var(--space-md);
+}
+
+.skeleton--line {
+  height: 12px;
+  margin-bottom: 10px;
+}
+
+.skeleton--line-short {
+  width: 55%;
+}
+
+.skeleton--price {
+  width: 35%;
+  height: 20px;
+  margin-top: var(--space-md);
+}
+
+@keyframes skeleton-wave {
+  from {
+    background-position: 200% 0;
+  }
+  to {
+    background-position: -200% 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .skeleton {
+    animation: none;
+  }
+}
