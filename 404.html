@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Lumen — загрузка</title>
+    <script>
+      // SPA-fallback для GitHub Pages: сохраняем глубокий путь
+      // и открываем приложение с параметром redirect.
+      (function () {
+        var base = "/kr5-react-shop";
+        var path = window.location.pathname;
+        var rest = path.indexOf(base) === 0 ? path.slice(base.length) : path;
+
+        if (!rest) {
+          rest = "/";
+        }
+
+        var target =
+          base +
+          "/?redirect=" +
+          encodeURIComponent(rest + window.location.search + window.location.hash);
+
+        window.location.replace(target);
+      })();
+    </script>
+  </head>
+  <body></body>
+</html>

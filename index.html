@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/kr5-react-shop/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Lumen — SPA-каталог настольных ламп на React: маршрутизация, поиск, фильтры, корзина и форма заявки."
+    />
+    <title>Lumen — SPA-каталог настольных ламп</title>
+    <script>
+      // GitHub Pages отдаёт 404.html для глубоких ссылок.
+      // 404.html переадресует сюда с параметром redirect — возвращаем адрес.
+      (function () {
+        var params = new URLSearchParams(window.location.search);
+        var redirect = params.get("redirect");
+        if (!redirect) return;
+
+        params.delete("redirect");
+        var query = params.toString();
+        var base = "/kr5-react-shop";
+        var url = base + redirect;
+
+        if (query) {
+          url += (url.indexOf("?") === -1 ? "?" : "&") + query;
+        }
+
+        window.history.replaceState(null, "", url);
+      })();
+    </script>
+    <script type="module" crossorigin src="/kr5-react-shop/assets/index-CjkjH9ek.js"></script>
+    <link rel="stylesheet" crossorigin href="/kr5-react-shop/assets/index-CgvI3m0_.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
